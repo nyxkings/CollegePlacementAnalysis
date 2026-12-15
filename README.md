@@ -4,7 +4,8 @@ Exploratory data analysis and machine-learning classification on a
 10,000-row college placement dataset — including an audit of why the model
 performs suspiciously well.
 
-**Author:** Ada Chinda · [GitHub](https://github.com/nyxkings) ·
+**Author:** Ada Chinda · [Portfolio](https://nyxkings.github.io/ada-chinda/) ·
+[GitHub](https://github.com/nyxkings) ·
 [LinkedIn](https://www.linkedin.com/in/ada-chinda-455466264/)
 
 ## Question
